@@ -1,0 +1,6 @@
+{
+  "name": "M19 TWS Ultra Companion",
+  "description": "Smart Bluetooth companion app for M19 TWS Ultra earbuds featuring LED case monitoring, noise control, 10-band audiophile EQ studio with real-time FFT spectrum visualizer, DSP harmonic enhancers, touch gesture customization, and earbud locator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
