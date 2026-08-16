@@ -7,6 +7,7 @@ import {
   Power, 
   Bluetooth
 } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 import { 
   TabType, 
   NoiseModeType, 
@@ -464,6 +465,7 @@ export default function App() {
           setDeviceInfo((prev) => ({ ...prev, firmware: newVer }));
         }}
       />
+      <Analytics />
     </div>
   );
 }
